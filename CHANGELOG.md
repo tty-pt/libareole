@@ -1,7 +1,5 @@
 # Changelog
 
-## [Unreleased]
-
 ## [1.3.0] - 2026-12-02
 
 - **Continuous LOD Morph Factor & Mid-Split Occlusion Solver Fixes (`include/ttypt/areole.h`, `npm/include/ttypt/areole.h`, `src/ar_pool.c`, `src/ar_populate.c`, `src/ar_solver.c`, `src/areole_internal.h`, `tests/test_areole.c`)**:
